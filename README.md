@@ -1,6 +1,6 @@
 # Team Name
 ## About
-This repository is for our branching and merge conflict activity.
+We are grade 9-pottasium and this README is for Comsci 3 under our instructor Kyle P. Enorio
 ## Members
 | Name | Role | GitHub Username |
 |---|---|---|
