@@ -24,3 +24,6 @@ Ask us questions through the Issues tab.
 - Achieve high **workflow** efficiency with collaborators
 - Understanding **merge conflicts** and how to accurately solve them
 - Master the **basics of Github**
+
+## Table of Contents
+- [About](#about)
