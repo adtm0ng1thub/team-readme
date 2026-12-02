@@ -1,6 +1,6 @@
 # Team Name
 ## About
-We are grade 9-pottasium and this README is for Comsci 3 under our instructor Kyle P. Enorio
+We are grade 9-pottasium and this README is for Comsci 3 under our instructor Kyle M. Enorio
 ## Members
 | Name | Role | GitHub Username |
 |---|---|---|
