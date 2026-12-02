@@ -6,7 +6,7 @@ We are Grade 9-Potassium and this README is for Comsci 3 under our instructor Ky
 - [About](#about)
 - [Members](#members)
 - [Tools We Use](#tools-we-use)
-- [Meeting Schedule](#meeting-schedule)
+- [Schedule](#schedule)
 - [Contact](#contact)
 - [Learning Goals](#learning-goals)
   
