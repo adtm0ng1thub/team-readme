@@ -1,6 +1,6 @@
 # Team Name
 ## About
-We are from section 9 - Potassium, and we use Python for our programming language.
+We are Grade 9-Pottasium and this README is for Comsci 3 under our instructor Kyle M. Enorio. We used Python for our programming language.
 ## Members
 | Name | Role | GitHub Username |
 |---|---|---|
