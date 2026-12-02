@@ -1,6 +1,15 @@
-# Team Name
+# Team Ramdon 
 ## About
-We are Grade 9-Pottasium and this README is for Comsci 3 under our instructor Kyle M. Enorio. We used Python for our programming language.
+We are Grade 9-Potassium and this README is for Comsci 3 under our instructor Kyle M. Enorio. We used Python for our programming language.
+
+## Table of Contents
+- [About](#about)
+- [Members](#members)
+- [Tools We Use](#tools-we-use)
+- [Meeting Schedule](#meeting-schedule)
+- [Contact](#contact)
+- [Learning Goals](#learning-goals)
+  
 ## Members
 | Name | Role | GitHub Username |
 |---|---|---|
