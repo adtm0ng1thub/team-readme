@@ -1,6 +1,6 @@
 # Team Name
 ## About
-This repository is for our branching and merge conflict activity.
+We are from section 9 - Potassium, and we use Python for our programming language.
 ## Members
 | Name | Role | GitHub Username |
 |---|---|---|
